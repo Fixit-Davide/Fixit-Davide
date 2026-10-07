@@ -9,11 +9,7 @@ My name is Davide and I am a Mechatronic Engineer graduated from Politecnico di 
 With my multidisciplinary background, I possess a comprehensive understanding of mechanical, electrical, and computer engineering principles, allowing me to approach robotics challenges from a holistic perspective. I apply this knowledge to develop innovative and efficient solutions for space robots, leveraging my expertise in software development and autonomous navigation.
 
 ##
-<a href="https://github.com/Fixit-Davide/github-readme-stats">
-  <img height=150 align="center" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Fixit-Davide&show_icons=true&theme=radical&rank_icon=github&count_private=true&show_icons=false" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=150 align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=Fixit-Davide&layout=compact&langs_count=8&card_width=310&theme=radical" />
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Fixit-Davide)](https://github.com/stats-organization/github-stats-extended)
 </a>
 
 ## Code
