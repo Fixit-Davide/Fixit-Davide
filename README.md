@@ -1,49 +1,45 @@
 <p align="center">
-  <img height="20%" width="20%" align="center" src="https://github.com/Fixit-Davide/Fixit-Davide/blob/main/icon/rover_animation.gif" />
- <h2 align="center">Hello there,</h2>
-</p>
-My name is Davide and I am a Mechatronic Engineer graduated from Politecnico di Torino.
-
-
-
-With my multidisciplinary background, I possess a comprehensive understanding of mechanical, electrical, and computer engineering principles, allowing me to approach robotics challenges from a holistic perspective. I apply this knowledge to develop innovative and efficient solutions for space robots, leveraging my expertise in software development and autonomous navigation.
-
-##
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Fixit-Davide)](https://github.com/stats-organization/github-stats-extended)
-</a>
-
-## Code
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/CPP.svg"></a>
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/C.svg"></a>
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/CMake-Dark.svg"></a>
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Python-Dark.svg"></a>
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Matlab-Dark.svg"></a>
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Linux-Dark.svg"></a>
-<a><img height="40" src="https://github.com/Fixit-Davide/Fixit-Davide/blob/main/icon/Simulink_Logo.png"></a>
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Docker.svg"></a>
-<a><img height="40" src="https://github.com/Fixit-Davide/Fixit-Davide/blob/main/icon/ros2_logo.png"></a>
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/ROS-Dark.svg"></a>
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Github-Dark.svg"></a>
-<a><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/GithubActions-Dark.svg"></a>
-
-## Find me
-<a href="https://www.linkedin.com/in/davide-graziato/"><img height="40" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg"></a>
-
-<p align="left">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&width=150&height=100&section=footer"/>
+  <img src="icon/rover_animation.gif" width="160" alt="Rover animation" />
 </p>
 
-<!--
-**Fixit-Davide/Fixit-Davide** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">Hi, I'm Davide 👋</h2>
+<p align="center">
+  Mechatronic Engineer · Robotics software for space and aerial vehicles · ROS 2 · C++
+</p>
 
-Here are some ideas to get you started:
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Fixit-Davide)](https://github.com/anuraghazra/github-readme-stats)
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+I'm a Mechatronic Engineer (Politecnico di Torino) working on **autonomous navigation for space robots and UAVs**.
+My background spans mechanics, electronics and software, so I like owning a robot end to end, from sensors and
+state estimation through mapping and planning to the code that runs on the vehicle.
+
+- 🛰️ **Working on:** <!-- e.g. navigation software for planetary rovers at TAS-I -->
+- 🚁 **Side project:** [`uav_nav`](https://github.com/Fixit-Davide/uav_nav), a ROS 2 navigation stack for PX4 drones
+- 🧭 **Interests:** state estimation, 3D mapping, motion planning, behavior trees
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/davide-graziato/)
+
+## 🔧 Featured projects
+
+| Project | What it does |
+|---|---|
+| [**imu_zupt**](https://github.com/Fixit-Davide/imu_zupt) ⭐ | Zero-velocity update (ZUPT) algorithm for filtering IMU data |
+| [**uav_nav**](https://github.com/Fixit-Davide/uav_nav) | ROS 2 navigation for PX4: lidar voxel map (Bonxai), moving-object tracking, A* + Informed-RRT*, behavior-tree navigator with 3D recoveries |
+| [**PX4-ROS2-Drone-Composable**](https://github.com/Fixit-Davide/PX4-ROS2-Drone-Composable) | Composable ROS 2 node publishing UAV pose, velocity and trajectory |
+| [**ros-systemctl**](https://github.com/Fixit-Davide/ros-systemctl) | Control systemd services through standard ROS 2 services |
+
+## 🧰 Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,py,cmake,ros,linux,docker,githubactions,matlab&theme=dark" alt="C++, C, Python, CMake, ROS, Linux, Docker, GitHub Actions, MATLAB" />
+  <img src="icon/Simulink_Logo.png" height="48" alt="Simulink" />
+</p>
+
+**Robotics:** ROS 2 (Humble/Jazzy), Nav2, ros2_control, PX4, Gazebo<br>
+**Perception & mapping:** OctoMap, Bonxai, ZED cameras, lidar
+
+## 📊 Stats
+
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=Fixit-Davide&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Fixit-Davide&layout=compact&hide_border=true&theme=transparent" height="165" alt="Top languages" />
+</p>
